@@ -13,11 +13,13 @@ Native Rust and Win32: a single 3 MB program, no embedded browser.
 2. Double-click it.
 3. If Windows shows a blue "Windows protected your PC" window, click **More info**, then **Run anyway**. It appears because the installer is not signed yet.
 
+On some Windows 11 PCs, **Smart App Control** blocks Firefly instead, with no "Run anyway" button. Windows does not let you make an exception for one app, so Firefly cannot be installed there until it is signed. We suggest leaving that protection on and coming back later.
+
 That's it: Firefly starts by itself.
 
 ![Firefly's bar with the weather panel open](docs/screenshot.png)
 
-> Firefly is in beta, and its interface is in French for now.
+> Firefly is in beta. Its interface is in English and French, chosen in Settings, General.
 
 ## Features
 
@@ -33,7 +35,7 @@ That's it: Firefly starts by itself.
 
 Firefly installs for the current user, without administrator rights. On first launch, the apps pinned to the Windows taskbar are copied in the same order.
 
-Firefly looks for a new version once a day and tells you. It installs only when you click **Installer** in Settings, À propos, and your settings are kept. The download is checked against a signature before it runs. To uninstall, use Windows Settings, Apps.
+Firefly looks for a new version once a day and tells you. It installs only when you click **Install** in Settings, About, and your settings are kept. The download is checked against a signature before it runs. To uninstall, use Windows Settings, Apps.
 
 **Ctrl + Alt + Shift + F** quits Firefly and brings back the Windows taskbar. It also comes back by itself if Firefly crashes. As a last resort, run `Firefly.exe --restore`.
 
@@ -69,7 +71,7 @@ Over Bluetooth, a PlayStation controller only reports its level in its full mode
 
 Firefly has no account and no telemetry.
 
-- Once a day it reads the latest version number from GitHub. You can turn this off in Settings, À propos.
+- Once a day it reads the latest version number from GitHub. You can turn this off in Settings, About.
 - Weather sends the chosen city's position, rounded to about 1 km, to Open-Meteo.
 - Crypto prices are read from Coinbase's public API.
 - Calendar only contacts the link you paste. The link stays in `config.json` on your PC.

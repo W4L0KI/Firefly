@@ -29,11 +29,11 @@ That's it: Firefly starts by itself.
 - **Start menu, search and media player**, with the album art's colours.
 - **Quick settings**: Wi-Fi, Bluetooth, brightness of each screen, volume, audio output, a per-app mixer, dark mode, night light and a colour picker.
 - **Window effects** when minimising and restoring: Genie, Zoom, Slide, Fade, Spring, Curtain, CRT, Blinds and Pixels.
-- **Widgets**: weather, prayer times, CPU, memory, network, graphics card, storage, device batteries, notifications, timer and Pomodoro, notes, days left, calendar (iCal), clipboard, crypto prices, microphone, screenshot, and Claude and Codex quotas. A widget you have not added uses nothing.
+- **Widgets**: weather, prayer times, CPU, memory, network, graphics card, storage, device batteries, notifications, Discord calls (mute, deafen, volume, hang up), timer and Pomodoro, notes, days left, calendar (iCal), clipboard, crypto prices, microphone, screenshot, and Claude and Codex quotas. A widget you have not added uses nothing.
 
 ## Update and uninstall
 
-Firefly installs for the current user, without administrator rights. On first launch, the apps pinned to the Windows taskbar are copied in the same order.
+Firefly installs for the current user, without administrator rights. The apps pinned to the Windows taskbar appear in the same order, and later changes made there are followed (this can be turned off).
 
 Firefly looks for a new version once a day and tells you. It installs only when you click **Install** in Settings, About, and your settings are kept. The download is checked against a signature before it runs. To uninstall, use Windows Settings, Apps.
 

@@ -73,6 +73,7 @@ Over Bluetooth, a PlayStation controller only reports its level in its full mode
 Firefly has no account and no telemetry.
 
 - Once a day, and when you open Settings, it reads the latest version number from GitHub. You can turn this off in Settings, About.
+- Suggestions are sent only when you click **Send**: your text, your email if you give it, and Firefly's version and language. They go through a small relay to a private Discord channel.
 - Weather sends the chosen city's position, rounded to about 1 km, to Open-Meteo.
 - Crypto prices are read from Coinbase's public API.
 - Calendar only contacts the link you paste. The link stays in `config.json` on your PC.

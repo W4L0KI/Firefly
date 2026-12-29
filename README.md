@@ -23,21 +23,22 @@ That's it: Firefly starts by itself.
 
 ## Features
 
-- **Liquid Glass**: refraction, blur, tint and reflections, all adjustable. It can be turned off for a plain background.
+- **Liquid Glass**: refraction, blur, tint and reflections, all adjustable. Or a plain style in any colour, opacity and outline you like, with panels that grow out of the bar.
 - **Free layout**: drag any element or group exactly where you want it, separately on each screen.
 - **Two screens**: choose what each bar shows. Clicking an app opens its window on that screen, and hovering previews only that screen's windows.
 - **Start menu, search and media player**, with the album art's colours.
-- **Quick settings**: Wi-Fi, Bluetooth, brightness of each screen, volume, audio output, a per-app mixer, dark mode, night light and a colour picker.
+- **Quick settings**: Wi-Fi, Bluetooth, brightness of each screen, volume, audio output, a per-app mixer, dark mode, night light and a colour picker, in five layouts.
+- **App menu**: right-click an app in the bar, Start or search to uninstall it, run it as administrator, open its file location, or pin and unpin it.
 - **Window effects** when minimising and restoring: Genie, Zoom, Slide, Fade, Spring, Curtain, CRT, Blinds and Pixels.
-- **Widgets**: weather, prayer times, CPU, memory, network, graphics card, storage, device batteries, notifications, Discord calls (mute, deafen, volume, hang up), timer and Pomodoro, notes, days left, calendar (iCal), clipboard, crypto prices, microphone, screenshot, and Claude and Codex quotas. A widget you have not added uses nothing.
+- **Widgets**: weather, prayer times, CPU, memory, network, graphics card, storage, device batteries, notifications, Discord calls (mute, deafen, volume, hang up), incoming WhatsApp messages (from Windows notifications), timer and Pomodoro, notes, days left, calendar (iCal), clipboard, crypto prices, microphone, screenshot, and Claude and Codex quotas. A widget you have not added uses nothing.
 
 ## Update and uninstall
 
 Firefly installs for the current user, without administrator rights. The apps pinned to the Windows taskbar appear in the same order, and later changes made there are followed (this can be turned off).
 
-Firefly looks for a new version once a day and tells you. It installs only when you click **Install** in Settings, About, and your settings are kept. The download is checked against a signature before it runs. To uninstall, use Windows Settings, Apps.
+Firefly looks for a new version once a day and when you open Settings, and tells you. It installs only when you click **Install** in Settings, About, and your settings are kept. The download is checked against a signature before it runs. To uninstall, use Windows Settings, Apps.
 
-**Ctrl + Alt + Shift + F** quits Firefly and brings back the Windows taskbar. It also comes back by itself if Firefly crashes. As a last resort, run `Firefly.exe --restore`.
+**Ctrl + Alt + Shift + F** quits Firefly and brings back the Windows taskbar. It also comes back by itself if Firefly crashes, and Firefly then restarts. As a last resort, run `Firefly.exe --restore`.
 
 ## Useful gestures
 
@@ -71,7 +72,7 @@ Over Bluetooth, a PlayStation controller only reports its level in its full mode
 
 Firefly has no account and no telemetry.
 
-- Once a day it reads the latest version number from GitHub. You can turn this off in Settings, About.
+- Once a day, and when you open Settings, it reads the latest version number from GitHub. You can turn this off in Settings, About.
 - Weather sends the chosen city's position, rounded to about 1 km, to Open-Meteo.
 - Crypto prices are read from Coinbase's public API.
 - Calendar only contacts the link you paste. The link stays in `config.json` on your PC.

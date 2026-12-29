@@ -1,0 +1,2 @@
+e7e03115874ff4b434943c232f5e5079c0e4af1741bd1109763bdce96018998907fd1db58a3488211f2c385c53cac3e27f24357bd8e34263368a0bbe5395de89
+{"version": "0.19.0", "size": 1832399, "sha256": "0d3339784a3308d5d986373ac865ea498943ad9b231b816ffd7a0bdb01a5867b", "notes": ["Une idée ? Envoie-la-moi depuis les paramètres", "Message de bienvenue à la première ouverture"], "notes_en": ["Got an idea? Send it to me from Settings", "Welcome message the first time you open Firefly"]}

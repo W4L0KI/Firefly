@@ -1,0 +1,2 @@
+- Got an idea? Send it to me from Settings
+- Welcome message the first time you open Firefly

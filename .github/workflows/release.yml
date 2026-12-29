@@ -1,0 +1,18 @@
+# Creates the GitHub release from the files of the "release" branch.
+name: Release
+on:
+  push:
+    branches: [release]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          v=$(cat version.txt)
+          sha256sum -c sums.txt
+          gh release create "v$v" Firefly-Setup.exe update.txt --target main --title "Firefly $v" --notes-file notes.md --latest

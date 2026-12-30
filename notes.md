@@ -1,2 +1,6 @@
-- Got an idea? Send it to me from Settings
-- Welcome message the first time you open Firefly
+- New widgets: screen time, ping, calculator
+- Word of the day, file shelf and Recycle Bin
+- Four icon styles to choose from in Appearance
+- Search through the widgets
+- Discord: hang-up button and more accurate duration
+- The Settings background no longer turns blurry

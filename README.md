@@ -3,7 +3,7 @@
 # Firefly
 
 A light taskbar for Windows 10 (2004 or later) and 11, with a Liquid Glass look.
-Native Rust and Win32: a single 3 MB program, no embedded browser.
+Native Rust and Win32: a single 4 MB program, no embedded browser.
 
 <p align="center">
   <a href="https://github.com/W4L0KI/Firefly/releases/latest/download/Firefly-Setup.exe"><img src="docs/download.png" width="460" alt="Download Firefly for Windows"></a>
@@ -29,8 +29,9 @@ That's it: Firefly starts by itself.
 - **Start menu, search and media player**, with the album art's colours.
 - **Quick settings**: Wi-Fi, Bluetooth, brightness of each screen, volume, audio output, a per-app mixer, dark mode, night light and a colour picker, in five layouts.
 - **App menu**: right-click an app in the bar, Start or search to uninstall it, run it as administrator, open its file location, or pin and unpin it.
+- **Icon styles** for the Settings window: Simple, Firefly, Bare and Preview.
 - **Window effects** when minimising and restoring: Genie, Zoom, Slide, Fade, Spring, Curtain, CRT, Blinds and Pixels.
-- **Widgets**: weather, prayer times, CPU, memory, network, graphics card, storage, device batteries, notifications, Discord calls (mute, deafen, volume, hang up), incoming WhatsApp messages (from Windows notifications), timer and Pomodoro, notes, days left, calendar (iCal), clipboard, crypto prices, microphone, screenshot, and Claude and Codex quotas. A widget you have not added uses nothing.
+- **Widgets**: weather, prayer times, CPU, memory, network, graphics card, storage, device batteries, notifications, Discord calls (mute, deafen, volume, hang up), incoming WhatsApp messages (from Windows notifications), timer and Pomodoro, notes, days left, calendar (iCal), clipboard, crypto prices, microphone, screenshot, screen time, ping, calculator (units and currencies), word of the day, file shelf, Recycle Bin, and Claude and Codex quotas. A widget you have not added uses nothing.
 
 ## Update and uninstall
 
@@ -52,6 +53,7 @@ Firefly looks for a new version once a day and when you open Settings, and tells
 | Hover CPU, memory, graphics or network | The 3, 5 or 10 busiest programs |
 | Middle-click an app | New window |
 | Drop a file or shortcut on the bar | Pin it |
+| Drop a file on the shelf | Keep it at hand, then drag a copy out |
 | Scroll over the sound icon | Volume |
 
 ## Device batteries
@@ -76,6 +78,10 @@ Firefly has no account and no telemetry.
 - Suggestions are sent only when you click **Send**: your text, your email if you give it, and Firefly's version and language. They go through a small relay to a private Discord channel.
 - Weather sends the chosen city's position, rounded to about 1 km, to Open-Meteo.
 - Crypto prices are read from Coinbase's public API.
+- The calculator reads exchange rates from Frankfurter when you open its currency page, at most once a day. The amounts you type stay on your PC.
+- Word of the day asks Wiktionary for the day's word when you open its panel.
+- Ping sends a small signal to Cloudflare (1.1.1.1), or to the address you choose, every five seconds, and every second while its panel is open.
+- Screen time is counted and kept on your PC only, for 31 days. You can erase it at any time.
 - Calendar only contacts the link you paste. The link stays in `config.json` on your PC.
 - Web search opens Google in your browser.
 - The clipboard history is kept in memory only, and skips entries from password managers.
@@ -97,7 +103,7 @@ Settings are stored in `%APPDATA%\Firefly\config.json`.
 
 ## Credits
 
-Cities come from [GeoNames](https://www.geonames.org) (CC BY 4.0) and weather from [Open-Meteo](https://open-meteo.com). The font is derived from [Inter](https://rsms.me/inter/) (OFL, see [license](Inter-LICENSE.txt)).
+Cities come from [GeoNames](https://www.geonames.org) (CC BY 4.0) and weather from [Open-Meteo](https://open-meteo.com). Exchange rates come from [Frankfurter](https://frankfurter.dev) and full definitions from [Wiktionary](https://www.wiktionary.org) (CC BY-SA). The font is derived from [Inter](https://rsms.me/inter/) (OFL, see [license](Inter-LICENSE.txt)).
 
 The battery protocols were understood thanks to [Solaar](https://github.com/pwr-Solaar/Solaar), [HeadsetControl](https://github.com/Sapd/HeadsetControl), [rivalcfg](https://github.com/flozz/rivalcfg), [OpenRazer](https://github.com/openrazer/openrazer) and the Linux kernel's PlayStation driver. No code was copied from them.
 
